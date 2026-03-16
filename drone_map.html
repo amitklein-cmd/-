@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_28ddfcc3e5429c032a89a5f808ec0c9b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_28ddfcc3e5429c032a89a5f808ec0c9b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_28ddfcc3e5429c032a89a5f808ec0c9b = L.map(
+                "map_28ddfcc3e5429c032a89a5f808ec0c9b",
+                {
+                    center: [32.28288194444444, 34.994993388888886],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 1,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b20fffb65e40f35f04c046b65b68ea38 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b20fffb65e40f35f04c046b65b68ea38.addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var marker_94520a538ed7d68b1579f358211ec7d3 = L.marker(
+                [32.28288194444444, 34.994993388888886],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_90e2a0ecbf6664b7ae3e0a1479cdf6c6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bf80e53643711bda90e07540bfffde04 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_431fbfb0cd878b0505cdfda9ec5af078 = $(`<div id="html_431fbfb0cd878b0505cdfda9ec5af078" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0221.JPG</b><br><br>                     <a href="DJI_0221.JPG" target="_blank">                         <img src="DJI_0221.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_bf80e53643711bda90e07540bfffde04.setContent(html_431fbfb0cd878b0505cdfda9ec5af078);
+            
+        
+
+        marker_94520a538ed7d68b1579f358211ec7d3.bindPopup(popup_bf80e53643711bda90e07540bfffde04)
+        ;
+
+        
+    
+    
+                marker_94520a538ed7d68b1579f358211ec7d3.setIcon(icon_90e2a0ecbf6664b7ae3e0a1479cdf6c6);
+            
+    
+            var marker_e20ff527f1fe278b3ea31335744972e2 = L.marker(
+                [32.28287811111111, 34.99492888888889],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_96276971efb0b7593fa4c471364c6d9c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e46a183dc86b820264efedb528dccc3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9ad128abbffd04beb7512d9a74eabf14 = $(`<div id="html_9ad128abbffd04beb7512d9a74eabf14" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0222.JPG</b><br><br>                     <a href="DJI_0222.JPG" target="_blank">                         <img src="DJI_0222.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_9e46a183dc86b820264efedb528dccc3.setContent(html_9ad128abbffd04beb7512d9a74eabf14);
+            
+        
+
+        marker_e20ff527f1fe278b3ea31335744972e2.bindPopup(popup_9e46a183dc86b820264efedb528dccc3)
+        ;
+
+        
+    
+    
+                marker_e20ff527f1fe278b3ea31335744972e2.setIcon(icon_96276971efb0b7593fa4c471364c6d9c);
+            
+    
+            var marker_890311bc9f9ef17a45d73eea79d8cc62 = L.marker(
+                [32.281410916666665, 34.99831558333334],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_3b2a624734e25284e6c67e9b1c327c57 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa39b5d9f025477d858deef2799ef192 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_80ab0175a5a2f2d957428fd1f824bd01 = $(`<div id="html_80ab0175a5a2f2d957428fd1f824bd01" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0223.JPG</b><br><br>                     <a href="DJI_0223.JPG" target="_blank">                         <img src="DJI_0223.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_aa39b5d9f025477d858deef2799ef192.setContent(html_80ab0175a5a2f2d957428fd1f824bd01);
+            
+        
+
+        marker_890311bc9f9ef17a45d73eea79d8cc62.bindPopup(popup_aa39b5d9f025477d858deef2799ef192)
+        ;
+
+        
+    
+    
+                marker_890311bc9f9ef17a45d73eea79d8cc62.setIcon(icon_3b2a624734e25284e6c67e9b1c327c57);
+            
+    
+            var marker_ab22fc7a2514f4b28b3220368d7e4856 = L.marker(
+                [32.27942422222222, 34.99851088888889],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_ad457815d963de1ec3d33a90e2a55e06 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b9e0b727fd728b9e13b5f8c8902c1f20 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_633c0ce3d71251973b78dbceb614cd01 = $(`<div id="html_633c0ce3d71251973b78dbceb614cd01" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0224.JPG</b><br><br>                     <a href="DJI_0224.JPG" target="_blank">                         <img src="DJI_0224.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_b9e0b727fd728b9e13b5f8c8902c1f20.setContent(html_633c0ce3d71251973b78dbceb614cd01);
+            
+        
+
+        marker_ab22fc7a2514f4b28b3220368d7e4856.bindPopup(popup_b9e0b727fd728b9e13b5f8c8902c1f20)
+        ;
+
+        
+    
+    
+                marker_ab22fc7a2514f4b28b3220368d7e4856.setIcon(icon_ad457815d963de1ec3d33a90e2a55e06);
+            
+    
+            var marker_6a1ec7ecfa8e79d44835f15bb2501534 = L.marker(
+                [32.27838236111111, 35.00007519444444],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_0d71ef0dd1e3dcef3a78e10c11d33eff = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8f9cd6be51abe5986944a5ae275dd041 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_212f3354550aada39ef4751a62c7c239 = $(`<div id="html_212f3354550aada39ef4751a62c7c239" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0225.JPG</b><br><br>                     <a href="DJI_0225.JPG" target="_blank">                         <img src="DJI_0225.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_8f9cd6be51abe5986944a5ae275dd041.setContent(html_212f3354550aada39ef4751a62c7c239);
+            
+        
+
+        marker_6a1ec7ecfa8e79d44835f15bb2501534.bindPopup(popup_8f9cd6be51abe5986944a5ae275dd041)
+        ;
+
+        
+    
+    
+                marker_6a1ec7ecfa8e79d44835f15bb2501534.setIcon(icon_0d71ef0dd1e3dcef3a78e10c11d33eff);
+            
+    
+            var marker_79529569f3920d69510df51e205fd161 = L.marker(
+                [32.278621916666665, 35.00174475],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_a6a34610d430b9753aa421521ee070c9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_094cf36bd99d38f0dcd0f58355ab194d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c9e1b39adcb9658df6ce17a9f5d49bba = $(`<div id="html_c9e1b39adcb9658df6ce17a9f5d49bba" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0226.JPG</b><br><br>                     <a href="DJI_0226.JPG" target="_blank">                         <img src="DJI_0226.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_094cf36bd99d38f0dcd0f58355ab194d.setContent(html_c9e1b39adcb9658df6ce17a9f5d49bba);
+            
+        
+
+        marker_79529569f3920d69510df51e205fd161.bindPopup(popup_094cf36bd99d38f0dcd0f58355ab194d)
+        ;
+
+        
+    
+    
+                marker_79529569f3920d69510df51e205fd161.setIcon(icon_a6a34610d430b9753aa421521ee070c9);
+            
+    
+            var marker_1e57320d0c2c6329bba40f65f985b84b = L.marker(
+                [32.280105444444445, 35.00320661111111],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_da41a73686cf6ed9a85ac1f0a9a1bf55 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_552eb9629a7a3d093cb2b692b0c322ed = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cf5634499b971d283394080ef9599612 = $(`<div id="html_cf5634499b971d283394080ef9599612" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0227.JPG</b><br><br>                     <a href="DJI_0227.JPG" target="_blank">                         <img src="DJI_0227.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_552eb9629a7a3d093cb2b692b0c322ed.setContent(html_cf5634499b971d283394080ef9599612);
+            
+        
+
+        marker_1e57320d0c2c6329bba40f65f985b84b.bindPopup(popup_552eb9629a7a3d093cb2b692b0c322ed)
+        ;
+
+        
+    
+    
+                marker_1e57320d0c2c6329bba40f65f985b84b.setIcon(icon_da41a73686cf6ed9a85ac1f0a9a1bf55);
+            
+    
+            var marker_e03f11d3dab92c794fdae10ed369c0a7 = L.marker(
+                [32.28202480555556, 35.00296947222222],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_8d1be7f05e621b95ee7af22c539fc4a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_827aac8bb9d636137d65ab2b61606167 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_31c0964099748784bfa7f1123888c648 = $(`<div id="html_31c0964099748784bfa7f1123888c648" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0228.JPG</b><br><br>                     <a href="DJI_0228.JPG" target="_blank">                         <img src="DJI_0228.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_827aac8bb9d636137d65ab2b61606167.setContent(html_31c0964099748784bfa7f1123888c648);
+            
+        
+
+        marker_e03f11d3dab92c794fdae10ed369c0a7.bindPopup(popup_827aac8bb9d636137d65ab2b61606167)
+        ;
+
+        
+    
+    
+                marker_e03f11d3dab92c794fdae10ed369c0a7.setIcon(icon_8d1be7f05e621b95ee7af22c539fc4a4);
+            
+    
+            var marker_68ca09f91fcef9d27e292fd6de898b78 = L.marker(
+                [32.28202341666667, 35.002969916666665],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_6d978ab74921174ff5afd8ddfd5166a5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8ef130a09004bffb109db3477ee9e41f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3ba3965b1a4e8678270f2a099a5651a = $(`<div id="html_a3ba3965b1a4e8678270f2a099a5651a" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0229.JPG</b><br><br>                     <a href="DJI_0229.JPG" target="_blank">                         <img src="DJI_0229.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_8ef130a09004bffb109db3477ee9e41f.setContent(html_a3ba3965b1a4e8678270f2a099a5651a);
+            
+        
+
+        marker_68ca09f91fcef9d27e292fd6de898b78.bindPopup(popup_8ef130a09004bffb109db3477ee9e41f)
+        ;
+
+        
+    
+    
+                marker_68ca09f91fcef9d27e292fd6de898b78.setIcon(icon_6d978ab74921174ff5afd8ddfd5166a5);
+            
+    
+            var marker_bec1deb71dc25b076cc0cafe85aeaf8a = L.marker(
+                [32.28314288888889, 35.00196313888889],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_b9578d6d399381f300b3a05dfa36d8b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8861710db224630bb1f879686e3475bb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1186763882db6c53a2cfaddb27f8a5f6 = $(`<div id="html_1186763882db6c53a2cfaddb27f8a5f6" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0230.JPG</b><br><br>                     <a href="DJI_0230.JPG" target="_blank">                         <img src="DJI_0230.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_8861710db224630bb1f879686e3475bb.setContent(html_1186763882db6c53a2cfaddb27f8a5f6);
+            
+        
+
+        marker_bec1deb71dc25b076cc0cafe85aeaf8a.bindPopup(popup_8861710db224630bb1f879686e3475bb)
+        ;
+
+        
+    
+    
+                marker_bec1deb71dc25b076cc0cafe85aeaf8a.setIcon(icon_b9578d6d399381f300b3a05dfa36d8b4);
+            
+    
+            var marker_7438c48f61183f9622b58356da5587b3 = L.marker(
+                [32.28078880555555, 35.00084825],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_dbb190bfdd52c2ef8b3d2772ed1a1856 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6c2a5cdaa63d995c4b836a6036eb82ee = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_034ae5ed7487302b662d814dd85402cd = $(`<div id="html_034ae5ed7487302b662d814dd85402cd" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0231.JPG</b><br><br>                     <a href="DJI_0231.JPG" target="_blank">                         <img src="DJI_0231.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_6c2a5cdaa63d995c4b836a6036eb82ee.setContent(html_034ae5ed7487302b662d814dd85402cd);
+            
+        
+
+        marker_7438c48f61183f9622b58356da5587b3.bindPopup(popup_6c2a5cdaa63d995c4b836a6036eb82ee)
+        ;
+
+        
+    
+    
+                marker_7438c48f61183f9622b58356da5587b3.setIcon(icon_dbb190bfdd52c2ef8b3d2772ed1a1856);
+            
+    
+            var marker_9682ee038144fed7b95550b78f894b8b = L.marker(
+                [32.28083897222222, 35.00083425],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_186d0856ae747c2ed33fef26129669eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_43fb57821d2b11a31cd5116197097e6c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_159216cb7717b80a1c320fd3f002ac71 = $(`<div id="html_159216cb7717b80a1c320fd3f002ac71" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0232.JPG</b><br><br>                     <a href="DJI_0232.JPG" target="_blank">                         <img src="DJI_0232.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_43fb57821d2b11a31cd5116197097e6c.setContent(html_159216cb7717b80a1c320fd3f002ac71);
+            
+        
+
+        marker_9682ee038144fed7b95550b78f894b8b.bindPopup(popup_43fb57821d2b11a31cd5116197097e6c)
+        ;
+
+        
+    
+    
+                marker_9682ee038144fed7b95550b78f894b8b.setIcon(icon_186d0856ae747c2ed33fef26129669eb);
+            
+    
+            var marker_0667da9c9c898e900468e0e6e8d0742e = L.marker(
+                [32.280342194444444, 34.996007],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_ed0c022b8615a737db4805d4ca805b1c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8d332f500b50dc7c8df15f6ee69aec21 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5d476f4cfeed8d8afdd05b82f7a7f81c = $(`<div id="html_5d476f4cfeed8d8afdd05b82f7a7f81c" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0233.JPG</b><br><br>                     <a href="DJI_0233.JPG" target="_blank">                         <img src="DJI_0233.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_8d332f500b50dc7c8df15f6ee69aec21.setContent(html_5d476f4cfeed8d8afdd05b82f7a7f81c);
+            
+        
+
+        marker_0667da9c9c898e900468e0e6e8d0742e.bindPopup(popup_8d332f500b50dc7c8df15f6ee69aec21)
+        ;
+
+        
+    
+    
+                marker_0667da9c9c898e900468e0e6e8d0742e.setIcon(icon_ed0c022b8615a737db4805d4ca805b1c);
+            
+    
+            var marker_0b3810a8833cf8132f448fef04176835 = L.marker(
+                [32.28034183333333, 34.99600486111111],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_6af83c718f875401ae4d342eb8baf738 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_246e71e5c5e6413a9e1ecef40624d373 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_131ed532ac42a3cba78eaae0f8621f0f = $(`<div id="html_131ed532ac42a3cba78eaae0f8621f0f" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0234.JPG</b><br><br>                     <a href="DJI_0234.JPG" target="_blank">                         <img src="DJI_0234.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_246e71e5c5e6413a9e1ecef40624d373.setContent(html_131ed532ac42a3cba78eaae0f8621f0f);
+            
+        
+
+        marker_0b3810a8833cf8132f448fef04176835.bindPopup(popup_246e71e5c5e6413a9e1ecef40624d373)
+        ;
+
+        
+    
+    
+                marker_0b3810a8833cf8132f448fef04176835.setIcon(icon_6af83c718f875401ae4d342eb8baf738);
+            
+    
+            var marker_bc5f54971633a031377cd4fe4efb907f = L.marker(
+                [32.2784445, 34.993716166666665],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_6d33a6ff3a005f15d0e2409f854e5a29 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fd518f608127f85722addba7ec4a9427 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_869647bb289c54d2e6c39f84d2d3701b = $(`<div id="html_869647bb289c54d2e6c39f84d2d3701b" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0235.JPG</b><br><br>                     <a href="DJI_0235.JPG" target="_blank">                         <img src="DJI_0235.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_fd518f608127f85722addba7ec4a9427.setContent(html_869647bb289c54d2e6c39f84d2d3701b);
+            
+        
+
+        marker_bc5f54971633a031377cd4fe4efb907f.bindPopup(popup_fd518f608127f85722addba7ec4a9427)
+        ;
+
+        
+    
+    
+                marker_bc5f54971633a031377cd4fe4efb907f.setIcon(icon_6d33a6ff3a005f15d0e2409f854e5a29);
+            
+    
+            var marker_3a0affc1504f5d4de99f7d83670343e4 = L.marker(
+                [32.27844486111111, 34.993714833333335],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_5abfefa155139b05021c189bcc49d7e2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2bbb273ff3f987ddfaadb3b15cfbcd1d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2ead7124d8df9e499210602901daefa1 = $(`<div id="html_2ead7124d8df9e499210602901daefa1" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0236.JPG</b><br><br>                     <a href="DJI_0236.JPG" target="_blank">                         <img src="DJI_0236.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_2bbb273ff3f987ddfaadb3b15cfbcd1d.setContent(html_2ead7124d8df9e499210602901daefa1);
+            
+        
+
+        marker_3a0affc1504f5d4de99f7d83670343e4.bindPopup(popup_2bbb273ff3f987ddfaadb3b15cfbcd1d)
+        ;
+
+        
+    
+    
+                marker_3a0affc1504f5d4de99f7d83670343e4.setIcon(icon_5abfefa155139b05021c189bcc49d7e2);
+            
+    
+            var marker_b26754e85f8af8131635ac3440c29b04 = L.marker(
+                [32.2758095, 34.992276305555556],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_3a5499fd937849d6012aa60921d453c6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_57d002c170aca49d7a2eaaeeb75bccba = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7901cfd58db653c62ebe54b984ff30a7 = $(`<div id="html_7901cfd58db653c62ebe54b984ff30a7" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0237.JPG</b><br><br>                     <a href="DJI_0237.JPG" target="_blank">                         <img src="DJI_0237.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_57d002c170aca49d7a2eaaeeb75bccba.setContent(html_7901cfd58db653c62ebe54b984ff30a7);
+            
+        
+
+        marker_b26754e85f8af8131635ac3440c29b04.bindPopup(popup_57d002c170aca49d7a2eaaeeb75bccba)
+        ;
+
+        
+    
+    
+                marker_b26754e85f8af8131635ac3440c29b04.setIcon(icon_3a5499fd937849d6012aa60921d453c6);
+            
+    
+            var marker_63043d46c23d39ac6577d154a7bc209c = L.marker(
+                [32.27580897222222, 34.99227452777778],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_05f80461d2f32d88387e1860d92b6f5c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_02baf87d97289d0df1e6e860477da149 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e6df9366228d290ed33542b20075c1ea = $(`<div id="html_e6df9366228d290ed33542b20075c1ea" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0238.JPG</b><br><br>                     <a href="DJI_0238.JPG" target="_blank">                         <img src="DJI_0238.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_02baf87d97289d0df1e6e860477da149.setContent(html_e6df9366228d290ed33542b20075c1ea);
+            
+        
+
+        marker_63043d46c23d39ac6577d154a7bc209c.bindPopup(popup_02baf87d97289d0df1e6e860477da149)
+        ;
+
+        
+    
+    
+                marker_63043d46c23d39ac6577d154a7bc209c.setIcon(icon_05f80461d2f32d88387e1860d92b6f5c);
+            
+    
+            var marker_c9d7d01502d105d853de77ee7a0b6d13 = L.marker(
+                [32.27290036111111, 34.99072802777778],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_9b7435fc480d0235b5c5e2216b6937d6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ad338b995ff82a0c6a219be39d30a778 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_072f0b05a999aa14f1af20128ebcf718 = $(`<div id="html_072f0b05a999aa14f1af20128ebcf718" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0239.JPG</b><br><br>                     <a href="DJI_0239.JPG" target="_blank">                         <img src="DJI_0239.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_ad338b995ff82a0c6a219be39d30a778.setContent(html_072f0b05a999aa14f1af20128ebcf718);
+            
+        
+
+        marker_c9d7d01502d105d853de77ee7a0b6d13.bindPopup(popup_ad338b995ff82a0c6a219be39d30a778)
+        ;
+
+        
+    
+    
+                marker_c9d7d01502d105d853de77ee7a0b6d13.setIcon(icon_9b7435fc480d0235b5c5e2216b6937d6);
+            
+    
+            var marker_c4e449938b558de84916e6cd6d449855 = L.marker(
+                [32.27290191666667, 34.99072594444444],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_c5e9c6b41d83e97608165e821e9a0bfe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_adf7305c62eb56016149ee35c63847a3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e48d314a275a22743df75aac765aa858 = $(`<div id="html_e48d314a275a22743df75aac765aa858" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0240.JPG</b><br><br>                     <a href="DJI_0240.JPG" target="_blank">                         <img src="DJI_0240.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_adf7305c62eb56016149ee35c63847a3.setContent(html_e48d314a275a22743df75aac765aa858);
+            
+        
+
+        marker_c4e449938b558de84916e6cd6d449855.bindPopup(popup_adf7305c62eb56016149ee35c63847a3)
+        ;
+
+        
+    
+    
+                marker_c4e449938b558de84916e6cd6d449855.setIcon(icon_c5e9c6b41d83e97608165e821e9a0bfe);
+            
+    
+            var marker_9f351b577acdbe5cdbc233b8bea8d603 = L.marker(
+                [32.26943186111111, 34.98878922222222],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_d176d7d221554c9fecb19a9df2ced775 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4cf5432280efea0efdb2b95807a54f99 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5ae8ae5bc6699084821c4a72b65645d2 = $(`<div id="html_5ae8ae5bc6699084821c4a72b65645d2" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0241.JPG</b><br><br>                     <a href="DJI_0241.JPG" target="_blank">                         <img src="DJI_0241.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_4cf5432280efea0efdb2b95807a54f99.setContent(html_5ae8ae5bc6699084821c4a72b65645d2);
+            
+        
+
+        marker_9f351b577acdbe5cdbc233b8bea8d603.bindPopup(popup_4cf5432280efea0efdb2b95807a54f99)
+        ;
+
+        
+    
+    
+                marker_9f351b577acdbe5cdbc233b8bea8d603.setIcon(icon_d176d7d221554c9fecb19a9df2ced775);
+            
+    
+            var marker_06bc3ff4ec644494a168c00e535ecd13 = L.marker(
+                [32.269431, 34.98878811111111],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_0880d3936d0d801eeda706111b83765e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fe7d04c673f370810ab4d643c696cfc7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_27b8eaddaa81f1bc5def6a4d8e6a3824 = $(`<div id="html_27b8eaddaa81f1bc5def6a4d8e6a3824" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0242.JPG</b><br><br>                     <a href="DJI_0242.JPG" target="_blank">                         <img src="DJI_0242.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_fe7d04c673f370810ab4d643c696cfc7.setContent(html_27b8eaddaa81f1bc5def6a4d8e6a3824);
+            
+        
+
+        marker_06bc3ff4ec644494a168c00e535ecd13.bindPopup(popup_fe7d04c673f370810ab4d643c696cfc7)
+        ;
+
+        
+    
+    
+                marker_06bc3ff4ec644494a168c00e535ecd13.setIcon(icon_0880d3936d0d801eeda706111b83765e);
+            
+    
+            var marker_6805d3af456c12edbf03464d1de011e5 = L.marker(
+                [32.266678999999996, 34.987293722222226],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_11809bfc0d7b85ec0a57f2e1023250db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30fa62be5656da0fbd69ba3ac01eac0e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fd5829a173216dfcbbe3a68ee068f918 = $(`<div id="html_fd5829a173216dfcbbe3a68ee068f918" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0243.JPG</b><br><br>                     <a href="DJI_0243.JPG" target="_blank">                         <img src="DJI_0243.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_30fa62be5656da0fbd69ba3ac01eac0e.setContent(html_fd5829a173216dfcbbe3a68ee068f918);
+            
+        
+
+        marker_6805d3af456c12edbf03464d1de011e5.bindPopup(popup_30fa62be5656da0fbd69ba3ac01eac0e)
+        ;
+
+        
+    
+    
+                marker_6805d3af456c12edbf03464d1de011e5.setIcon(icon_11809bfc0d7b85ec0a57f2e1023250db);
+            
+    
+            var marker_1b85a138913195f8b69cf1d2b4313cbe = L.marker(
+                [32.26668130555556, 34.98729536111111],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_c48da888f060de8d83dccf3718cac535 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5bb6016edee5c27eaf3cc3b4eb69fe06 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ea432d12b2191166eaea1d2682140b82 = $(`<div id="html_ea432d12b2191166eaea1d2682140b82" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0244.JPG</b><br><br>                     <a href="DJI_0244.JPG" target="_blank">                         <img src="DJI_0244.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_5bb6016edee5c27eaf3cc3b4eb69fe06.setContent(html_ea432d12b2191166eaea1d2682140b82);
+            
+        
+
+        marker_1b85a138913195f8b69cf1d2b4313cbe.bindPopup(popup_5bb6016edee5c27eaf3cc3b4eb69fe06)
+        ;
+
+        
+    
+    
+                marker_1b85a138913195f8b69cf1d2b4313cbe.setIcon(icon_c48da888f060de8d83dccf3718cac535);
+            
+    
+            var marker_acd7b47aa628664ec59bd8912ac58454 = L.marker(
+                [32.26278194444444, 34.98629116666667],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_ef3743ddc036463b1cff242630dcfcf0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e122b789c0ad7ce786fc9a492421aab7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fa7c198ac95774e75a8f0d5439d3c378 = $(`<div id="html_fa7c198ac95774e75a8f0d5439d3c378" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0245.JPG</b><br><br>                     <a href="DJI_0245.JPG" target="_blank">                         <img src="DJI_0245.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_e122b789c0ad7ce786fc9a492421aab7.setContent(html_fa7c198ac95774e75a8f0d5439d3c378);
+            
+        
+
+        marker_acd7b47aa628664ec59bd8912ac58454.bindPopup(popup_e122b789c0ad7ce786fc9a492421aab7)
+        ;
+
+        
+    
+    
+                marker_acd7b47aa628664ec59bd8912ac58454.setIcon(icon_ef3743ddc036463b1cff242630dcfcf0);
+            
+    
+            var marker_72c40cfe609ebfeb35f107243ffc52a9 = L.marker(
+                [32.261457416666666, 34.984257472222225],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_9d4edcbe7d46900e69db849e28ed6dc2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f125ee93b51313229d0edc9f9ff9a4fc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bb564d3834a1af3021d026d987208103 = $(`<div id="html_bb564d3834a1af3021d026d987208103" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0246.JPG</b><br><br>                     <a href="DJI_0246.JPG" target="_blank">                         <img src="DJI_0246.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_f125ee93b51313229d0edc9f9ff9a4fc.setContent(html_bb564d3834a1af3021d026d987208103);
+            
+        
+
+        marker_72c40cfe609ebfeb35f107243ffc52a9.bindPopup(popup_f125ee93b51313229d0edc9f9ff9a4fc)
+        ;
+
+        
+    
+    
+                marker_72c40cfe609ebfeb35f107243ffc52a9.setIcon(icon_9d4edcbe7d46900e69db849e28ed6dc2);
+            
+    
+            var marker_e891e7271a28f65f5a36aa177d2d7057 = L.marker(
+                [32.26145755555556, 34.98425602777778],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_38e344b8cceff1e626dc3ac444ef8a94 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c9fea316816203ed4c70e717f72c169 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0ecb2c7480793d148e46dd271a8fdefa = $(`<div id="html_0ecb2c7480793d148e46dd271a8fdefa" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0247.JPG</b><br><br>                     <a href="DJI_0247.JPG" target="_blank">                         <img src="DJI_0247.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_4c9fea316816203ed4c70e717f72c169.setContent(html_0ecb2c7480793d148e46dd271a8fdefa);
+            
+        
+
+        marker_e891e7271a28f65f5a36aa177d2d7057.bindPopup(popup_4c9fea316816203ed4c70e717f72c169)
+        ;
+
+        
+    
+    
+                marker_e891e7271a28f65f5a36aa177d2d7057.setIcon(icon_38e344b8cceff1e626dc3ac444ef8a94);
+            
+    
+            var marker_ea6d4bc429759d0b4c3c9ce0afb945d4 = L.marker(
+                [32.25911694444444, 34.98319613888889],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_442225e7d685430d99e8c77472d94fdf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b902d6e9cdbc8f236d406b00bdfd8b74 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6e48ae7e43d54be6bfbd9a23dafda58b = $(`<div id="html_6e48ae7e43d54be6bfbd9a23dafda58b" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0248.JPG</b><br><br>                     <a href="DJI_0248.JPG" target="_blank">                         <img src="DJI_0248.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_b902d6e9cdbc8f236d406b00bdfd8b74.setContent(html_6e48ae7e43d54be6bfbd9a23dafda58b);
+            
+        
+
+        marker_ea6d4bc429759d0b4c3c9ce0afb945d4.bindPopup(popup_b902d6e9cdbc8f236d406b00bdfd8b74)
+        ;
+
+        
+    
+    
+                marker_ea6d4bc429759d0b4c3c9ce0afb945d4.setIcon(icon_442225e7d685430d99e8c77472d94fdf);
+            
+    
+            var marker_07914589d059470744b65cc8ee96716c = L.marker(
+                [32.259115638888886, 34.98319405555556],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_1932b8c98bef9d932b32f69e91de04ce = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f7b8f44e08f20c90e81ef5c3679974c4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a3ea53584907ecbbe6b9d195d4c55066 = $(`<div id="html_a3ea53584907ecbbe6b9d195d4c55066" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0249.JPG</b><br><br>                     <a href="DJI_0249.JPG" target="_blank">                         <img src="DJI_0249.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_f7b8f44e08f20c90e81ef5c3679974c4.setContent(html_a3ea53584907ecbbe6b9d195d4c55066);
+            
+        
+
+        marker_07914589d059470744b65cc8ee96716c.bindPopup(popup_f7b8f44e08f20c90e81ef5c3679974c4)
+        ;
+
+        
+    
+    
+                marker_07914589d059470744b65cc8ee96716c.setIcon(icon_1932b8c98bef9d932b32f69e91de04ce);
+            
+    
+            var marker_4e07e62e5cb8625c959da8ecabe501a3 = L.marker(
+                [32.25670075, 34.982233694444446],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_3d640f1428fe03429dcf9627b3f2cc18 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1a31f6d6761feab43b8f52d18e2e55d5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7c0e3ea9e77a121e8ae7807942afaec3 = $(`<div id="html_7c0e3ea9e77a121e8ae7807942afaec3" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0250.JPG</b><br><br>                     <a href="DJI_0250.JPG" target="_blank">                         <img src="DJI_0250.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_1a31f6d6761feab43b8f52d18e2e55d5.setContent(html_7c0e3ea9e77a121e8ae7807942afaec3);
+            
+        
+
+        marker_4e07e62e5cb8625c959da8ecabe501a3.bindPopup(popup_1a31f6d6761feab43b8f52d18e2e55d5)
+        ;
+
+        
+    
+    
+                marker_4e07e62e5cb8625c959da8ecabe501a3.setIcon(icon_3d640f1428fe03429dcf9627b3f2cc18);
+            
+    
+            var marker_ae36dec3581a47625319b337e0342550 = L.marker(
+                [32.256699, 34.982231],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_2bd82661f3bb90e06e87e6346857bb98 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4c0d94cc72497a0df81598508bd41cb2 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3b0147eb41ecd73d6d8ca74e7f7c6975 = $(`<div id="html_3b0147eb41ecd73d6d8ca74e7f7c6975" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0251.JPG</b><br><br>                     <a href="DJI_0251.JPG" target="_blank">                         <img src="DJI_0251.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_4c0d94cc72497a0df81598508bd41cb2.setContent(html_3b0147eb41ecd73d6d8ca74e7f7c6975);
+            
+        
+
+        marker_ae36dec3581a47625319b337e0342550.bindPopup(popup_4c0d94cc72497a0df81598508bd41cb2)
+        ;
+
+        
+    
+    
+                marker_ae36dec3581a47625319b337e0342550.setIcon(icon_2bd82661f3bb90e06e87e6346857bb98);
+            
+    
+            var marker_3431af71dc1872b29cdc0105724f6586 = L.marker(
+                [32.253940666666665, 34.98153147222222],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_102cff6cc936e16f5bc1f4cb52b7ad54 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b96f31415b7ecc520513bedd092da819 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_08ab863a5a4b8ef68eee063a1137f8ce = $(`<div id="html_08ab863a5a4b8ef68eee063a1137f8ce" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0252.JPG</b><br><br>                     <a href="DJI_0252.JPG" target="_blank">                         <img src="DJI_0252.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_b96f31415b7ecc520513bedd092da819.setContent(html_08ab863a5a4b8ef68eee063a1137f8ce);
+            
+        
+
+        marker_3431af71dc1872b29cdc0105724f6586.bindPopup(popup_b96f31415b7ecc520513bedd092da819)
+        ;
+
+        
+    
+    
+                marker_3431af71dc1872b29cdc0105724f6586.setIcon(icon_102cff6cc936e16f5bc1f4cb52b7ad54);
+            
+    
+            var marker_19d1e6fd6ce18a7a17bc38889690ea81 = L.marker(
+                [32.253939, 34.981528583333336],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_5579ab1560e0419234b50aadfba5eb0f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_60f1be8a61ebf1d61d964cd30b987b99 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2dedcf2d37df63771a034f6f53d91ae8 = $(`<div id="html_2dedcf2d37df63771a034f6f53d91ae8" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0253.JPG</b><br><br>                     <a href="DJI_0253.JPG" target="_blank">                         <img src="DJI_0253.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_60f1be8a61ebf1d61d964cd30b987b99.setContent(html_2dedcf2d37df63771a034f6f53d91ae8);
+            
+        
+
+        marker_19d1e6fd6ce18a7a17bc38889690ea81.bindPopup(popup_60f1be8a61ebf1d61d964cd30b987b99)
+        ;
+
+        
+    
+    
+                marker_19d1e6fd6ce18a7a17bc38889690ea81.setIcon(icon_5579ab1560e0419234b50aadfba5eb0f);
+            
+    
+            var marker_1a449d2abb35b06e5cad20d302e2ea5e = L.marker(
+                [32.2521145, 34.98058766666667],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_649e95caca747951fc5bf7d26807ce0b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1fa3eb2a03d8604949c04d9b4f4fead4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9b53bc6ab98f2fffb2e2ba228cf78ada = $(`<div id="html_9b53bc6ab98f2fffb2e2ba228cf78ada" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0254.JPG</b><br><br>                     <a href="DJI_0254.JPG" target="_blank">                         <img src="DJI_0254.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_1fa3eb2a03d8604949c04d9b4f4fead4.setContent(html_9b53bc6ab98f2fffb2e2ba228cf78ada);
+            
+        
+
+        marker_1a449d2abb35b06e5cad20d302e2ea5e.bindPopup(popup_1fa3eb2a03d8604949c04d9b4f4fead4)
+        ;
+
+        
+    
+    
+                marker_1a449d2abb35b06e5cad20d302e2ea5e.setIcon(icon_649e95caca747951fc5bf7d26807ce0b);
+            
+    
+            var marker_57dca5d49b416575dd85ba147f049a57 = L.marker(
+                [32.25211497222222, 34.98058366666667],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_60783fcb2648bf2b1c814a41c17a273a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_69fc084c8bf39d5c2713dda703a2ebe5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f684f6a42445e1806bf558c58d9d3378 = $(`<div id="html_f684f6a42445e1806bf558c58d9d3378" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0255.JPG</b><br><br>                     <a href="DJI_0255.JPG" target="_blank">                         <img src="DJI_0255.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_69fc084c8bf39d5c2713dda703a2ebe5.setContent(html_f684f6a42445e1806bf558c58d9d3378);
+            
+        
+
+        marker_57dca5d49b416575dd85ba147f049a57.bindPopup(popup_69fc084c8bf39d5c2713dda703a2ebe5)
+        ;
+
+        
+    
+    
+                marker_57dca5d49b416575dd85ba147f049a57.setIcon(icon_60783fcb2648bf2b1c814a41c17a273a);
+            
+    
+            var marker_09cf5e0bc40f3815d355f75f7f6462f8 = L.marker(
+                [32.24933113888889, 34.97912922222223],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_c9674fc96c2861256faf6e47c3d351b0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_71586dab251b90ea0ec10b926245e4aa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7402e220134921bdd8ab25b2823a1a9c = $(`<div id="html_7402e220134921bdd8ab25b2823a1a9c" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0256.JPG</b><br><br>                     <a href="DJI_0256.JPG" target="_blank">                         <img src="DJI_0256.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_71586dab251b90ea0ec10b926245e4aa.setContent(html_7402e220134921bdd8ab25b2823a1a9c);
+            
+        
+
+        marker_09cf5e0bc40f3815d355f75f7f6462f8.bindPopup(popup_71586dab251b90ea0ec10b926245e4aa)
+        ;
+
+        
+    
+    
+                marker_09cf5e0bc40f3815d355f75f7f6462f8.setIcon(icon_c9674fc96c2861256faf6e47c3d351b0);
+            
+    
+            var marker_5431265558a96e9fc6ba9db704ff4fe6 = L.marker(
+                [32.24932988888889, 34.97912730555556],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_a5c610cfe01c69171c5c62402337198f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f2127c7a9c00cb566578b7980e1e6d5 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_55a23a9df496c4df66d819839e0db110 = $(`<div id="html_55a23a9df496c4df66d819839e0db110" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0257.JPG</b><br><br>                     <a href="DJI_0257.JPG" target="_blank">                         <img src="DJI_0257.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_2f2127c7a9c00cb566578b7980e1e6d5.setContent(html_55a23a9df496c4df66d819839e0db110);
+            
+        
+
+        marker_5431265558a96e9fc6ba9db704ff4fe6.bindPopup(popup_2f2127c7a9c00cb566578b7980e1e6d5)
+        ;
+
+        
+    
+    
+                marker_5431265558a96e9fc6ba9db704ff4fe6.setIcon(icon_a5c610cfe01c69171c5c62402337198f);
+            
+    
+            var marker_ec00b72c0d7f5eb8d5ffeb050dbcdf5f = L.marker(
+                [32.24932994444445, 34.97912769444444],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_24e099172ea3c2fb160c7454f56ff92a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3984edeca170b2fa061e98965aee681 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3b72af97126c22d426a353a18cc4d397 = $(`<div id="html_3b72af97126c22d426a353a18cc4d397" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0258.JPG</b><br><br>                     <a href="DJI_0258.JPG" target="_blank">                         <img src="DJI_0258.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_b3984edeca170b2fa061e98965aee681.setContent(html_3b72af97126c22d426a353a18cc4d397);
+            
+        
+
+        marker_ec00b72c0d7f5eb8d5ffeb050dbcdf5f.bindPopup(popup_b3984edeca170b2fa061e98965aee681)
+        ;
+
+        
+    
+    
+                marker_ec00b72c0d7f5eb8d5ffeb050dbcdf5f.setIcon(icon_24e099172ea3c2fb160c7454f56ff92a);
+            
+    
+            var marker_6cc06cf36377477c79c007a8e6379c31 = L.marker(
+                [32.24647013888889, 34.97816780555556],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_75762d1238d5b5b97a76047e34ab3980 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_30779419ba780d2fa1c14c95743c511d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bc2ff19276b7678ee5a5b0a3ab6e1d71 = $(`<div id="html_bc2ff19276b7678ee5a5b0a3ab6e1d71" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0259.JPG</b><br><br>                     <a href="DJI_0259.JPG" target="_blank">                         <img src="DJI_0259.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_30779419ba780d2fa1c14c95743c511d.setContent(html_bc2ff19276b7678ee5a5b0a3ab6e1d71);
+            
+        
+
+        marker_6cc06cf36377477c79c007a8e6379c31.bindPopup(popup_30779419ba780d2fa1c14c95743c511d)
+        ;
+
+        
+    
+    
+                marker_6cc06cf36377477c79c007a8e6379c31.setIcon(icon_75762d1238d5b5b97a76047e34ab3980);
+            
+    
+            var marker_65ecb09f067c9e6dbda676ef822816aa = L.marker(
+                [32.246468694444445, 34.978165000000004],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_ffeb37c3f60d4b739e103cf6d932b105 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb72e71142f22eaee4d515e748a285ac = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e0d919fe31b5291c846d8e6d5d58f85a = $(`<div id="html_e0d919fe31b5291c846d8e6d5d58f85a" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0260.JPG</b><br><br>                     <a href="DJI_0260.JPG" target="_blank">                         <img src="DJI_0260.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_cb72e71142f22eaee4d515e748a285ac.setContent(html_e0d919fe31b5291c846d8e6d5d58f85a);
+            
+        
+
+        marker_65ecb09f067c9e6dbda676ef822816aa.bindPopup(popup_cb72e71142f22eaee4d515e748a285ac)
+        ;
+
+        
+    
+    
+                marker_65ecb09f067c9e6dbda676ef822816aa.setIcon(icon_ffeb37c3f60d4b739e103cf6d932b105);
+            
+    
+            var marker_519e7deda46ae93259b98155cc7a858f = L.marker(
+                [32.24536619444444, 34.97773955555556],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_08336e18048ae28620ddd512538b82b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4bc0bef9329b0ef559eaf1d31cf688fb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_92143583e8554a474beeb6b2ab692be2 = $(`<div id="html_92143583e8554a474beeb6b2ab692be2" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0261.JPG</b><br><br>                     <a href="DJI_0261.JPG" target="_blank">                         <img src="DJI_0261.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_4bc0bef9329b0ef559eaf1d31cf688fb.setContent(html_92143583e8554a474beeb6b2ab692be2);
+            
+        
+
+        marker_519e7deda46ae93259b98155cc7a858f.bindPopup(popup_4bc0bef9329b0ef559eaf1d31cf688fb)
+        ;
+
+        
+    
+    
+                marker_519e7deda46ae93259b98155cc7a858f.setIcon(icon_08336e18048ae28620ddd512538b82b2);
+            
+    
+            var marker_cefbca60e8c04ec7f3b3eccd134fbf85 = L.marker(
+                [32.24536502777778, 34.977737000000005],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_c34b2eba5f3800d491b8ef413609b86f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_610068962f99fc31a02c9bf995fafcb7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_cee7a6ab14e64cb07016d90299772f2f = $(`<div id="html_cee7a6ab14e64cb07016d90299772f2f" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0262.JPG</b><br><br>                     <a href="DJI_0262.JPG" target="_blank">                         <img src="DJI_0262.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_610068962f99fc31a02c9bf995fafcb7.setContent(html_cee7a6ab14e64cb07016d90299772f2f);
+            
+        
+
+        marker_cefbca60e8c04ec7f3b3eccd134fbf85.bindPopup(popup_610068962f99fc31a02c9bf995fafcb7)
+        ;
+
+        
+    
+    
+                marker_cefbca60e8c04ec7f3b3eccd134fbf85.setIcon(icon_c34b2eba5f3800d491b8ef413609b86f);
+            
+    
+            var marker_1258827b6f5cdc5859317366deefdd26 = L.marker(
+                [32.23893616666667, 34.974892583333336],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_53262703f80d801a7c9d02e3e626069c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_18431678255c0a37921a30d28181f35f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_124668e39bbd711ef8f3d0e5d1d26ef0 = $(`<div id="html_124668e39bbd711ef8f3d0e5d1d26ef0" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0263.JPG</b><br><br>                     <a href="DJI_0263.JPG" target="_blank">                         <img src="DJI_0263.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_18431678255c0a37921a30d28181f35f.setContent(html_124668e39bbd711ef8f3d0e5d1d26ef0);
+            
+        
+
+        marker_1258827b6f5cdc5859317366deefdd26.bindPopup(popup_18431678255c0a37921a30d28181f35f)
+        ;
+
+        
+    
+    
+                marker_1258827b6f5cdc5859317366deefdd26.setIcon(icon_53262703f80d801a7c9d02e3e626069c);
+            
+    
+            var marker_999ff2b7ad330e187b9532f7bb68c7e7 = L.marker(
+                [32.24429938888889, 34.976276250000005],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_df57394d027052995ff5d8f793fe586a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bedd1cf5a2cd73faf63ab5edd3665886 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e78544a4d88423c0783f8d3e00c3b8ce = $(`<div id="html_e78544a4d88423c0783f8d3e00c3b8ce" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0264.JPG</b><br><br>                     <a href="DJI_0264.JPG" target="_blank">                         <img src="DJI_0264.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_bedd1cf5a2cd73faf63ab5edd3665886.setContent(html_e78544a4d88423c0783f8d3e00c3b8ce);
+            
+        
+
+        marker_999ff2b7ad330e187b9532f7bb68c7e7.bindPopup(popup_bedd1cf5a2cd73faf63ab5edd3665886)
+        ;
+
+        
+    
+    
+                marker_999ff2b7ad330e187b9532f7bb68c7e7.setIcon(icon_df57394d027052995ff5d8f793fe586a);
+            
+    
+            var marker_b7537920cfb888820b975c4ba85ac38f = L.marker(
+                [32.25005513888889, 34.978392694444445],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_d2d9c654018e5d42885d033fc2f99ad3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_810c2270d123e6ea27f3f7bfab321fd3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3bce8c76f5da110d79aae7876f6fb860 = $(`<div id="html_3bce8c76f5da110d79aae7876f6fb860" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0265.JPG</b><br><br>                     <a href="DJI_0265.JPG" target="_blank">                         <img src="DJI_0265.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_810c2270d123e6ea27f3f7bfab321fd3.setContent(html_3bce8c76f5da110d79aae7876f6fb860);
+            
+        
+
+        marker_b7537920cfb888820b975c4ba85ac38f.bindPopup(popup_810c2270d123e6ea27f3f7bfab321fd3)
+        ;
+
+        
+    
+    
+                marker_b7537920cfb888820b975c4ba85ac38f.setIcon(icon_d2d9c654018e5d42885d033fc2f99ad3);
+            
+    
+            var marker_8528b81f07b46f7e5df5a93b33670229 = L.marker(
+                [32.255149555555555, 34.980725972222224],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_35aa94b8f07da573631d56139891b057 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4b2fa9ac15fc5d51101cf9e9f78876d4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fbfc640251d7e7dc9dc038c360134806 = $(`<div id="html_fbfc640251d7e7dc9dc038c360134806" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0266.JPG</b><br><br>                     <a href="DJI_0266.JPG" target="_blank">                         <img src="DJI_0266.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_4b2fa9ac15fc5d51101cf9e9f78876d4.setContent(html_fbfc640251d7e7dc9dc038c360134806);
+            
+        
+
+        marker_8528b81f07b46f7e5df5a93b33670229.bindPopup(popup_4b2fa9ac15fc5d51101cf9e9f78876d4)
+        ;
+
+        
+    
+    
+                marker_8528b81f07b46f7e5df5a93b33670229.setIcon(icon_35aa94b8f07da573631d56139891b057);
+            
+    
+            var marker_cefb8a2c7aedf49498b3847e4a4a6283 = L.marker(
+                [32.255150722222226, 34.98072180555556],
+                {
+}
+            ).addTo(map_28ddfcc3e5429c032a89a5f808ec0c9b);
+        
+    
+            var icon_9897a0390284fdf22350c795ba3b191b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "cadetblue",
+  "iconColor": "white",
+  "icon": "camera",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c807597e74ad6f7a26cf01944690e459 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fd9c7042b43998c42117b133fde9eb52 = $(`<div id="html_fd9c7042b43998c42117b133fde9eb52" style="width: 100.0%; height: 100.0%;">                 <div style="width:200px; font-family:Arial;">                     <b style="font-size:12px;">DJI_0267.JPG</b><br><br>                     <a href="DJI_0267.JPG" target="_blank">                         <img src="DJI_0267.JPG" style="width:100%; border-radius:8px;">                     </a>                     <p style="font-size:10px; color:gray;">לחץ על התמונה להגדלה</p>                 </div>                 </div>`)[0];
+                popup_c807597e74ad6f7a26cf01944690e459.setContent(html_fd9c7042b43998c42117b133fde9eb52);
+            
+        
+
+        marker_cefb8a2c7aedf49498b3847e4a4a6283.bindPopup(popup_c807597e74ad6f7a26cf01944690e459)
+        ;
+
+        
+    
+    
+                marker_cefb8a2c7aedf49498b3847e4a4a6283.setIcon(icon_9897a0390284fdf22350c795ba3b191b);
+            
+</script>
+</html>
